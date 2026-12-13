@@ -17,6 +17,7 @@ BSc (Hons) Computer Science, University of Roehampton (2024), with prior experie
 | [Transcriptomics](https://github.com/alkabars/AI-Portfolio/tree/main/transcriptomics) | Exploratory donor-matched RNA-seq analysis and normalization sensitivity |
 | [HBB Variant Explorer](https://huggingface.co/spaces/alkabars/HBB-Variant-Explorer) | Interactive educational sequence-consequence demonstration |
 | [Recipe Recommender](https://github.com/alkabars/recipe-recommender) | Undergraduate Python/Flask final-year project; later security, usability and testing improvements |
+| [Confounding and Base-Rate Labs](https://github.com/alkabars/AI-Portfolio/tree/main/evidence-labs) | Interactive synthetic-data experiments in statistical reasoning and reliable AI evaluation; AI-assisted educational tools |
 
 ## Research interests
 
@@ -33,6 +34,6 @@ Currently developing knowledge of molecular biology, bioinformatics and scientif
 
 ## Research integrity
 
-The three biological-data investigations and interactive variant explorer are AI-assisted educational scaffolds. Independent reproduction, critical interpretation and personal contributions are pending. The original Recipe Recommender coursework is distinguished from its later AI-assisted maintenance. These projects are not peer-reviewed publications or clinical tools.
+The three biological-data investigations, interactive variant explorer and evidence learning labs are AI-assisted educational scaffolds. Independent reproduction, critical interpretation and personal contributions are pending. The original Recipe Recommender coursework is distinguished from its later AI-assisted maintenance. These projects are not peer-reviewed publications or clinical tools.
 
 English · Arabic · Swedish
