@@ -19,6 +19,7 @@ BSc (Hons) Computer Science, University of Roehampton (2024), with prior experie
 | [Recipe Recommender](https://github.com/alkabars/recipe-recommender) | Undergraduate Python/Flask final-year project; later security, usability and testing improvements |
 | [Confounding and Base-Rate Labs](https://github.com/alkabars/AI-Portfolio/tree/main/evidence-labs) | Interactive synthetic-data experiments in statistical reasoning and reliable AI evaluation; AI-assisted educational tools |
 | [AI Bias & Fairness Auditor](https://github.com/alkabars/AI-Portfolio/tree/main/fairness-auditor) | Synthetic group-level model evaluation and fairness metrics; AI-assisted educational tool |
+| [Research Evidence Explorer](https://github.com/alkabars/AI-Portfolio/tree/main/research-evidence-explorer) | Searchable PubMed metadata snapshot, paper comparison and source provenance; AI-assisted educational tool |
 
 ## Research interests
 
@@ -35,6 +36,6 @@ Currently developing knowledge of molecular biology, bioinformatics and scientif
 
 ## Research integrity
 
-The three biological-data investigations, interactive variant explorer, evidence learning labs and fairness auditor are AI-assisted educational scaffolds. Independent reproduction, critical interpretation and personal contributions are pending. The original Recipe Recommender coursework is distinguished from its later AI-assisted maintenance. These projects are not peer-reviewed publications or clinical tools.
+The three biological-data investigations, interactive variant explorer, evidence learning labs, fairness auditor and research evidence explorer are AI-assisted educational scaffolds. Independent reproduction, critical interpretation and personal contributions are pending. The original Recipe Recommender coursework is distinguished from its later AI-assisted maintenance. These projects are not peer-reviewed publications or clinical tools.
 
 English · Arabic · Swedish
