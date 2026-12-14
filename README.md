@@ -22,6 +22,7 @@ BSc (Hons) Computer Science, University of Roehampton (2024), with prior experie
 | [Research Evidence Explorer](https://github.com/alkabars/AI-Portfolio/tree/main/research-evidence-explorer) | Searchable PubMed metadata snapshot, paper comparison and source provenance; AI-assisted educational tool |
 | [Clinical Trial Representation Dashboard](https://github.com/alkabars/AI-Portfolio/tree/main/trial-representation) | ClinicalTrials.gov metadata, eligibility, enrolment and reporting transparency; AI-assisted educational tool |
 | [AI Hallucination Benchmark](https://github.com/alkabars/AI-Portfolio/tree/main/hallucination-benchmark) | Source-grounded LLM evaluation, citation checks, abstention and confidence; AI-assisted educational tool |
+| [Accessible Digital Systems Auditor](https://github.com/alkabars/AI-Portfolio/tree/main/accessibility-auditor) | Static HTML accessibility screening, contrast and manual review; AI-assisted educational tool |
 
 ## Research interests
 
@@ -38,6 +39,6 @@ Currently developing knowledge of molecular biology, bioinformatics and scientif
 
 ## Research integrity
 
-The three biological-data investigations, interactive variant explorer, evidence learning labs, fairness auditor, research evidence explorer, trial representation dashboard and hallucination benchmark are AI-assisted educational scaffolds. Independent reproduction, critical interpretation and personal contributions are pending. The original Recipe Recommender coursework is distinguished from its later AI-assisted maintenance. These projects are not peer-reviewed publications or clinical tools.
+The three biological-data investigations, interactive variant explorer, evidence learning labs, fairness auditor, research evidence explorer, trial representation dashboard, hallucination benchmark and accessibility auditor are AI-assisted educational scaffolds. Independent reproduction, critical interpretation and personal contributions are pending. The original Recipe Recommender coursework is distinguished from its later AI-assisted maintenance. These projects are not peer-reviewed publications or clinical tools.
 
 English · Arabic · Swedish
