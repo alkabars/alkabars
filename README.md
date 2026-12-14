@@ -24,6 +24,9 @@ BSc (Hons) Computer Science, University of Roehampton (2024), with prior experie
 | [AI Hallucination Benchmark](https://github.com/alkabars/AI-Portfolio/tree/main/hallucination-benchmark) | Source-grounded LLM evaluation, citation checks, abstention and confidence; AI-assisted educational tool |
 | [Accessible Digital Systems Auditor](https://github.com/alkabars/AI-Portfolio/tree/main/accessibility-auditor) | Static HTML accessibility screening, contrast and manual review; AI-assisted educational tool |
 
+| [Complex Systems Simulator](https://github.com/alkabars/AI-Portfolio/tree/main/complex-systems) | Deterministic threshold cascades on synthetic networks; AI-assisted educational prototype |
+| [Probability Calibration Lab](https://github.com/alkabars/AI-Portfolio/tree/main/calibration-lab) | Probability reliability, Brier score and binned calibration error; AI-assisted educational prototype |
+
 ## Research interests
 
 - Computational biology, genomics and gene expression
@@ -39,6 +42,6 @@ Currently developing knowledge of molecular biology, bioinformatics and scientif
 
 ## Research integrity
 
-The three biological-data investigations, interactive variant explorer, evidence learning labs, fairness auditor, research evidence explorer, trial representation dashboard, hallucination benchmark and accessibility auditor are AI-assisted educational scaffolds. Independent reproduction, critical interpretation and personal contributions are pending. The original Recipe Recommender coursework is distinguished from its later AI-assisted maintenance. These projects are not peer-reviewed publications or clinical tools.
+The three biological-data investigations, interactive variant explorer, evidence learning labs, fairness auditor, research evidence explorer, trial representation dashboard, hallucination benchmark, accessibility auditor, complex systems simulator and calibration lab are AI-assisted educational scaffolds. Independent reproduction, critical interpretation and personal contributions are pending. The original Recipe Recommender coursework is distinguished from its later AI-assisted maintenance. These projects are not peer-reviewed publications or clinical tools.
 
 English · Arabic · Swedish
